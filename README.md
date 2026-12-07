@@ -2,6 +2,9 @@
 
 ---
 
+https://api.open-meteo.com/v1/forecast?latitude=44.3511408&longitude=2.572849&current=temperature_2m,wind_speed_10m,wind_direction_10m,weather_code&timezone=auto
+
+
 ```php
 <?php
 session_start();
