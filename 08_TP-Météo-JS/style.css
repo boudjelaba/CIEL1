@@ -1,0 +1,16 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 10px;
+    font-family: Arial, sans-serif;
+}
+
+/*
+   - En-tête
+   - Météo actuelle
+   - Prévisions sur 4 jours
+   - Cartes et éléments visuels
+   - Responsive design
+*/
